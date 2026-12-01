@@ -1,5 +1,14 @@
 <h3><center>Bing View</center></h3>
 
+<table class="sn_2026-12" style="width:100%;">
+    <tr>
+        <td colspan="4" style="text-align:center">2026-12</td>
+    </tr>
+    <tr class="cont">
+        <td class="cont" style="padding:2px;font-size:0;text-align:center"><img src="https://bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg&pid=hp&w=160&h=90&rs=1&c=4" alt="帝企鹅，毛德皇后地，南极洲"/></td>
+    </tr>
+</table>
+
 <table class="sn_2026-11" style="width:100%;">
     <tr>
         <td colspan="4" style="text-align:center">2026-11</td>
